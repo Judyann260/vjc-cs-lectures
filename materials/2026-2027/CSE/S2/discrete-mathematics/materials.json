@@ -1,0 +1,10 @@
+{ "resources": [
+ {"title":"Introduction to Discrete Mathematics","category":"additional","fileType":"md","path":"additional-resources/introduction.md","description":"DEMONSTRATION MATERIAL: a short orientation note."},
+ {"title":"Module 1 demonstration summary","category":"lecture-notes","moduleId":"module-01","fileType":"md","path":"modules/module-01/notes-demo.md","description":"DEMONSTRATION MATERIAL: sample module summary."},
+ {"title":"Module 2 demonstration summary","category":"lecture-notes","moduleId":"module-02","fileType":"md","path":"modules/module-02/notes-demo.md","description":"DEMONSTRATION MATERIAL: sample module summary."},
+ {"title":"Module 3 demonstration summary","category":"lecture-notes","moduleId":"module-03","fileType":"md","path":"modules/module-03/notes-demo.md","description":"DEMONSTRATION MATERIAL: sample module summary."},
+ {"title":"Module 4 demonstration summary","category":"lecture-notes","moduleId":"module-04","fileType":"md","path":"modules/module-04/notes-demo.md","description":"DEMONSTRATION MATERIAL: sample module summary."},
+ {"title":"Sample assignment","category":"assignments","moduleId":"module-01","fileType":"md","path":"assignments/sample-assignment.md","description":"DEMONSTRATION MATERIAL: practice questions."},
+ {"title":"Set operations in Python","category":"sample-programs","fileType":"py","path":"sample-programs/set-operations.py","description":"DEMONSTRATION MATERIAL: viewable only, never run."},
+ {"title":"Reading tips","category":"references","fileType":"txt","path":"references/reading-tips.txt","description":"DEMONSTRATION MATERIAL: placeholder."}
+]}
